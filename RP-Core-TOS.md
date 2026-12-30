@@ -15,4 +15,4 @@ Last Updated: December 30, 2026
 ​5. Limitation of Liability
 ​To the maximum extent permitted by law, the developer of RP-Core is not liable for any damages, lost roles, accidental bans/kicks, or data loss resulting from your use or misconfiguration of the Bot.
 ​6. Contact
-​If you have questions about these Terms, contact us via our support server: [Your Support Server Invite] or email: [Your Contact Email].
+​If you have questions about these Terms, contact us via our support server: https://discord.gg/c9dxJmgnqQ or rockgamer410@gmail.com.
